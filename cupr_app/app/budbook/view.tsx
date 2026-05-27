@@ -7,6 +7,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { ProTab } from './ProTab';
 import { SocialTab } from './SocialTab';
 import { ShopTab } from './ShopTab';
+import { PlusTab } from './PlusTab';
 import { JournalTab } from './JournalTab';
 import { IntroTab } from './IntroTab';
 import { BUDBOOK_TABS } from '@/content/tabs';
@@ -44,6 +45,10 @@ function getCategoryContent(id: string) {
 
   if (id === 'shop') {
      return <ShopTab />;
+  }
+
+  if (id === 'plus') {
+     return <PlusTab />;
   }
 
   if (id === 'pro') {

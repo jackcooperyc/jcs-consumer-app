@@ -14,6 +14,7 @@ const NAV_LOGO_DIMS: Record<string, { width: number; height: number }> = {
   '/cuprbrandlogo.png': { width: 2730, height: 1536 },
   '/budbooklogo.png': { width: 2730, height: 1536 },
   '/BudBeatlogo.png': { width: 2730, height: 1536 },
+  '/Mainapplogocupr.png': { width: 5000, height: 5000 },
 };
 
 function getLogoDims(src: string): { width: number; height: number } {
@@ -85,12 +86,11 @@ function NavLabel({
 
   const defaultSizeClass = variant === 'desktop' ? 'h-4 md:h-5' : 'h-6';
   const sizeClass = label.logoSizeClassName ?? defaultSizeClass;
-  const filterStyle =
+  
+  const filterClass =
     effective === 'mono'
-      ? ({
-          filter: 'brightness(0) invert(1)',
-        } as const)
-      : undefined;
+      ? '[filter:brightness(0)] dark:[filter:brightness(0)_invert(1)]'
+      : '';
 
   const dims = getLogoDims(label.labelLogoSrc);
   return (
@@ -99,8 +99,7 @@ function NavLabel({
       alt={label.labelText}
       width={dims.width}
       height={dims.height}
-      style={filterStyle}
-      className={`${sizeClass} w-auto object-contain opacity-70 transition-opacity group-hover:opacity-100`}
+      className={`${sizeClass} ${filterClass} w-auto object-contain opacity-70 transition-opacity group-hover:opacity-100`}
       sizes="(max-width: 768px) 192px, 256px"
       priority
     />
@@ -116,7 +115,7 @@ const NAV_LINKS: NavLinkItem[] = [
       labelLogoSrc: '/Cuproslogo.png',
       logoStyle: 'auto',
       // Keep below header row (h-20) so overflow does not capture clicks on page content.
-      logoSizeClassName: 'max-h-12 md:max-h-[52px] w-auto -ml-2 md:-ml-3',
+      logoSizeClassName: 'max-h-12 md:max-h-[52px] w-auto -ml-2 md:-ml-3 scale-[1.75] origin-center',
     },
     dropdown: true,
     links: [
@@ -150,7 +149,7 @@ const NAV_LINKS: NavLinkItem[] = [
       labelText: 'DEMOS',
       labelLogoSrc: '/budbooklogo.png',
       logoStyle: 'auto',
-      logoSizeClassName: 'max-h-12 md:max-h-[52px] w-auto -ml-2 md:-ml-3',
+      logoSizeClassName: 'max-h-12 md:max-h-[52px] w-auto -ml-2 md:-ml-3 scale-[1.75] origin-center',
     },
     dropdown: true,
     links: [
@@ -193,30 +192,48 @@ export function Navbar() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-black/50 backdrop-blur-md">
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        {/* Desktop: show Vantage link where logo was */}
+        {/* Desktop: CŪPR logo icon + Vantage label */}
         <Link
           href="/"
-          className={`relative z-10 hidden md:flex text-xs uppercase tracking-[0.1em] transition-colors py-2 ${
+          className={`relative z-10 hidden md:flex items-center gap-2.5 transition-colors py-2 group ${
             pathname === '/' ? 'text-white' : 'text-white/50 hover:text-white'
           }`}
         >
-          Vantage
+          <Image
+            src="/Mainapplogocupr.png"
+            alt="CŪPR"
+            width={5000}
+            height={5000}
+            className="h-11 w-11 flex-shrink-0"
+            style={{ mixBlendMode: 'screen' }}
+            sizes="44px"
+            priority
+          />
+          <span className="text-xs uppercase tracking-[0.1em]">
+            Vantage
+          </span>
           {pathname === '/' && (
             <motion.div layoutId="nav-indicator-vantage" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />
           )}
         </Link>
 
-        {/* Tablet/Mobile: show main header logo */}
-        <Link href="/" className="relative z-10 flex items-center md:hidden">
+        {/* Mobile: CŪPR logo icon + Vantage label */}
+        <Link href="/" className="relative z-10 flex items-center gap-2 md:hidden">
           <Image
-            src="/cuprbrandlogo.png"
+            src="/Mainapplogocupr.png"
             alt="CŪPR"
-            width={2730}
-            height={1536}
-            className="h-16 w-auto object-contain"
-            sizes="128px"
+            width={5000}
+            height={5000}
+            className="h-12 w-12 flex-shrink-0"
+            style={{ mixBlendMode: 'screen' }}
+            sizes="48px"
             priority
           />
+          <span className={`text-xs uppercase tracking-[0.1em] ${
+            pathname === '/' ? 'text-white' : 'text-white/60'
+          }`}>
+            Vantage
+          </span>
         </Link>
 
         {/* Desktop Nav */}

@@ -60,6 +60,11 @@ export const BUDBOOK_TABS: ReadonlyArray<BudbookTab> = [
     desc: 'Seamlessly purchase premium cannabis accessories and CŪPR devices directly from the app.',
   },
   {
+    id: 'plus',
+    title: 'Plus+',
+    desc: 'Consumer Membership & Marketplace Architecture. The premium consumer tier of the JCS Ecosystem, enabling access to the decentralized P2P exchange.',
+  },
+  {
     id: 'pro',
     title: 'Pro',
     desc: 'Professional subscription for dispensaries, smoke shops, and influencers seeking greater visibility, stronger customer engagement, and connected retail utility within the BudBook ecosystem.',
