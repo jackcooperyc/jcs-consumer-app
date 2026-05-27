@@ -33,8 +33,8 @@ describe('content/tabs ID contracts', () => {
     expect(DATA_TABS.map(t => t.id)).toEqual(['proprietary', 'partner', 'third-party', 'end-users']);
   });
 
-  it('BUDBOOK_TABS exposes intro, journal, social, shop, and pro', () => {
-    expect(BUDBOOK_TABS.map(t => t.id)).toEqual(['intro', 'journal', 'social', 'shop', 'pro']);
+  it('BUDBOOK_TABS exposes intro, journal, social, shop, plus, and pro', () => {
+    expect(BUDBOOK_TABS.map(t => t.id)).toEqual(['intro', 'journal', 'social', 'shop', 'plus', 'pro']);
   });
 
   it.each([

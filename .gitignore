@@ -1,10 +1,27 @@
 .DS_Store
 *.log
 
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
 # Nested external SPA scaffolds — track the source separately, not their git metadata.
 Freestyle App/**/.git/
 Freestyle App/**/node_modules/
 Freestyle App/**/.next/
+
+# Large archives — store in releases or CDN, not git
+*.zip
+
+# Root public/ duplicates cupr_app/public/ — do not track
+/public/
 
 # macOS resource forks / Spotlight
 ._*

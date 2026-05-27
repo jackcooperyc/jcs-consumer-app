@@ -190,7 +190,7 @@ export function ShopTab() {
         <Info className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
         <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed font-light">
           <span className="font-medium text-amber-600 dark:text-amber-400">System Tip: </span>
-          Ensure your <span className="text-black dark:text-white font-medium">"My Shops"</span> dashboard is up to date. While the Shop connects you to the national UIN ecosystem, My Shops serves as your localised retail companion — granting you immediate access to live dispensary inventories, weekly specials, and synced customer loyalty accounts.
+          Ensure your <span className="text-black dark:text-white font-medium">&ldquo;My Shops&rdquo;</span> dashboard is up to date. While the Shop connects you to the national UIN ecosystem, My Shops serves as your localised retail companion — granting you immediate access to live dispensary inventories, weekly specials, and synced customer loyalty accounts.
         </p>
       </div>
 

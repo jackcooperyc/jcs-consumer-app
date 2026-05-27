@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "ecc.trim.v1",
+  "trimmedAt": "2026-05-27",
+  "repoStack": {
+    "languages": ["typescript"],
+    "frameworks": ["next.js", "react"],
+    "testStack": ["vitest", "testing-library"],
+    "packageManager": "npm"
+  },
+  "kept": {
+    "rules": {
+      "count": 23,
+      "patterns": ["common-*", "typescript-*", "web-*", "cupr-content-contract.mdc"]
+    },
+    "agents": [
+      "a11y-architect", "architect", "build-error-resolver", "code-architect",
+      "code-explorer", "code-reviewer", "code-simplifier", "comment-analyzer",
+      "doc-updater", "docs-lookup", "e2e-runner", "performance-optimizer",
+      "planner", "pr-test-analyzer", "refactor-cleaner", "security-reviewer",
+      "seo-specialist", "silent-failure-hunter", "tdd-guide",
+      "type-design-analyzer", "typescript-reviewer"
+    ],
+    "skills": [
+      "agent-introspection-debugging", "agent-sort", "ai-regression-testing",
+      "api-design", "article-writing", "backend-patterns", "code-tour",
+      "coding-standards", "configure-ecc", "content-engine", "documentation-lookup",
+      "e2e-testing", "eval-harness", "frontend-design", "frontend-patterns",
+      "frontend-slides", "hookify-rules", "investor-materials", "investor-outreach",
+      "market-research", "nextjs-turbopack", "security-review", "security-scan",
+      "skill-library", "skill-stocktake", "strategic-compact", "tdd-workflow",
+      "verification-loop"
+    ],
+    "commands": [
+      "agent-sort", "build-fix", "checkpoint", "code-review", "e2e",
+      "feature-dev", "hookify", "hookify-configure", "hookify-help", "hookify-list",
+      "plan", "prompt-optimize", "quality-gate", "refactor-clean", "resume-session",
+      "review-pr", "save-session", "skill-create", "skill-health", "tdd",
+      "test-coverage", "update-codemaps", "update-docs", "verify"
+    ]
+  },
+  "removed": {
+    "rules": ["cpp-*", "csharp-*", "dart-*", "golang-*", "java-*", "kotlin-*", "perl-*", "php-*", "python-*", "rust-*", "swift-*", "zh-*"],
+    "agents": ["cpp-*", "csharp-*", "dart-*", "flutter-*", "go-*", "gan-*", "java-*", "kotlin-*", "opensource-*", "python-*", "pytorch-*", "rust-*", "chief-of-staff", "conversation-analyzer", "database-reviewer", "healthcare-reviewer", "harness-optimizer", "loop-operator"],
+    "skills": "60 off-stack language/framework skills — see skill-library/SKILL.md",
+    "commands": "55 off-stack language/workflow commands",
+    "directories": [".cursor/.agents/ (duplicate skill mirror)"]
+  },
+  "restore": "Use configure-ecc skill or npx ecc-universal install to restore full bundle"
+}

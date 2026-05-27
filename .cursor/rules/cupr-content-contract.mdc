@@ -1,0 +1,38 @@
+---
+description: CŪPR marketing app content and tab ID contracts
+globs:
+  - cupr_app/content/**
+  - cupr_app/app/**/view.tsx
+  - cupr_app/tests/content/**
+alwaysApply: false
+---
+
+# CŪPR Content Contract
+
+## Copy SSOT
+
+Marketing tab labels and section copy live in `cupr_app/content/`:
+
+- `tabs.ts` — sidebar tab IDs, titles, eyebrows
+- `integrations.ts` — integration card copy
+
+Edit copy there first. Do not duplicate labels inline in `view.tsx` unless rendering dynamic content.
+
+## Tab ID stability
+
+Tab `id` values are a **stable contract** between:
+
+1. `content/tabs.ts` exports (`WEB_TABS`, `CMS_TABS`, `DATA_TABS`, `BUDBOOK_TABS`)
+2. `app/*/view.tsx` switch statements that pick tab body components
+3. `tests/content/tabs.test.ts` contract tests
+
+Renaming an ID without updating all three breaks routing silently.
+
+## Route pattern
+
+- `app/<route>/page.tsx` — metadata, server exports
+- `app/<route>/view.tsx` — client UI (`'use client'`)
+
+## BudBook mock API
+
+Local BudBook SPA uses mock routes under `cupr_app/app/api/` and `cupr_app/lib/budbook-mock/`. Never point mock payloads at production services.

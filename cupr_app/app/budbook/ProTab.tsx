@@ -164,7 +164,7 @@ export function ProTab() {
 
       {/* ── Segmented Pathways ── */}
       <div className="space-y-6">
-        <h3 className="text-xs uppercase tracking-widest text-neutral-500">Who It's For</h3>
+        <h3 className="text-xs uppercase tracking-widest text-neutral-500">Who It&apos;s For</h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {segments.map((s) => (
             <div

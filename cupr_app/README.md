@@ -36,7 +36,11 @@ CŪPR is a unified hardware + B2B SaaS + consumer app ecosystem for cannabis ret
 - `npm run build` - Build for production
 - `npm run start` - Start production server
 - `npm run lint` - Run ESLint
+- `npm run test` - Run Vitest tests
+- `npm run test:watch` - Run Vitest in watch mode
 - `npm run clean` - Remove `.next` build directory
+
+From the repo root you can run the same commands via `npm run <script>` (see root [README](../README.md)).
 
 ## Tech Stack
 

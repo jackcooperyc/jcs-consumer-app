@@ -1,0 +1,18 @@
+{
+  "name": "cupr-ecosystem",
+  "private": true,
+  "description": "CŪPR ecosystem — marketing showcase app and related tooling",
+  "scripts": {
+    "dev": "npm run dev --prefix cupr_app",
+    "build": "npm run build --prefix cupr_app",
+    "start": "npm run start --prefix cupr_app",
+    "lint": "npm run lint --prefix cupr_app",
+    "test": "npm run test --prefix cupr_app",
+    "test:watch": "npm run test:watch --prefix cupr_app",
+    "clean": "npm run clean --prefix cupr_app",
+    "install:app": "npm install --prefix cupr_app"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
